@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "targetprocess": {
+      "command": "node",
+      "args": [
+          "<absolute_path_to_index.js>"
+      ],
+      "env": {
+          "TP_DOMAIN": "name.tpondemand.com",
+          "TP_ACCESS_TOKEN": "<your_access_token>",
+          "TP_USER_EMAIL": "<your_email>",
+          "MCP_STRICT_MODE": "false"
+      }
+    }
+  }
+}
